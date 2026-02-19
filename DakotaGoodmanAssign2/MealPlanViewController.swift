@@ -31,6 +31,7 @@ class MealPlanViewController: UIViewController {
     @IBOutlet weak var SummaryLabel: UILabel! //How much weight is lost or gained
     @IBOutlet weak var StepsRemainLabel: UILabel! //Steps to balance if eating is more
     
+    
     @IBAction func SimulateButton(sender: Any) {
         let mealsKCal = Double(MealsTextField.text ?? "0") ?? 0
         let snacksKCal = Double(SnacksTextField.text ?? "0") ?? 0
@@ -74,6 +75,12 @@ class MealPlanViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
+        SimulateLabel.layer.cornerRadius = 12
+        SimulateLabel.clipsToBounds = true
+        SummaryLabel.layer.cornerRadius = 12
+        SummaryLabel.clipsToBounds = true
+        StepsRemainLabel.layer.cornerRadius = 12
+        StepsRemainLabel.clipsToBounds = true
     }
     
 
